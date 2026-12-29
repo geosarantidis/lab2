@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: httpd5
+  name: httpd5
+  namespace: lab2
+spec:
+  replicas: 5
+  selector:
+    matchLabels:
+      app: httpd5
+  template:
+    metadata:
+      labels:
+        app: httpd5
+    spec:
+      containers:
+      - image: httpd:alpine
+        imagePullPolicy: IfNotPresent
+        name: httpd
