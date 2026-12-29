@@ -6,7 +6,7 @@ metadata:
   name: httpd3
   namespace: lab2
 spec:
-  replicas: 2
+  replicas: 1
   selector:
     matchLabels:
       app: httpd3
